@@ -25,7 +25,7 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _Textura:
-        m_Texture: {fileID: 2800000, guid: ed9c8a667b6427444b875d2bebe5a6aa, type: 3}
+        m_Texture: {fileID: 2800000, guid: 04183d2bac3c0054aa075f32998df916, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:
@@ -44,7 +44,7 @@ Material:
     m_Floats:
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _Stregth: 0.003
+    - _Stregth: 0.03
     - _scale: 2
     m_Colors:
     - _Direction: {r: -2.14, g: -0.84, b: 0, a: 0}
