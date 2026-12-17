@@ -18,8 +18,8 @@ MonoBehaviour:
       serializedVersion: 2
       x: 852
       y: -1433
-      width: 474
-      height: 2509
+      width: 1381
+      height: 1191
     contents:
     - model: {fileID: 8926484042661614608}
       id: 0
@@ -39,8 +39,8 @@ MonoBehaviour:
     serializedVersion: 2
     x: 852
     y: -1433
-    width: 474
-    height: 3312
+    width: 1381
+    height: 1191
 --- !u!114 &114350483966674976
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -457,7 +457,7 @@ MonoBehaviour:
   - {fileID: 8926484042661614891}
   - {fileID: 8926484042661615025}
   - {fileID: 8926484042661615032}
-  m_UIPosition: {x: 877, y: -189}
+  m_UIPosition: {x: 1338, y: -1035}
   m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_InputSlots: []
@@ -495,7 +495,7 @@ MonoBehaviour:
   - {fileID: 8926484042661614830}
   - {fileID: 8926484042661614722}
   - {fileID: 8926484042661614912}
-  m_UIPosition: {x: 877, y: 1271}
+  m_UIPosition: {x: 1784, y: -993}
   m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_InputSlots:
