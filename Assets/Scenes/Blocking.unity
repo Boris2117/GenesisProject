@@ -56160,7 +56160,7 @@ MeshRenderer:
   m_IgnoreNormalsForChartDetection: 0
   m_ImportantGI: 0
   m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
+  m_SelectedEditorRenderState: 2
   m_MinimumChartSize: 4
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
@@ -74394,8 +74394,8 @@ Mesh:
     firstVertex: 0
     vertexCount: 6
     localAABB:
-      m_Center: {x: 86.50878, y: 2.7399665e-13, z: 40.76111}
-      m_Extent: {x: 113.95292, y: 2.7399665e-13, z: 60.364777}
+      m_Center: {x: 86.50878, y: 2.7399665e-13, z: 35.578167}
+      m_Extent: {x: 113.95292, y: 2.7399665e-13, z: 65.54772}
   m_Shapes:
     vertices: []
     shapes: []
@@ -74474,7 +74474,7 @@ Mesh:
       format: 0
       dimension: 0
     m_DataSize: 288
-    _typelessdata: 958ddbc1143f1a2b52d49cc1000000000000803fe22a1c290000803f0000000000000000000080bf958ddbc152d49cc1948ddbc100000000553b73c0000000000000803fe22a1c290000803f0000000000000000000080bf948ddbc1553b73c032764843143f1a2b52d49cc1000000000000803fe22a1c290000803f0000000000000000000080bf3276484352d49cc13076484300000000553b73c0000000000000803fe12a1c290000803f0000000000000000000080bf30764843553b73c0948ddbc1000000007440ca42000000000000803f000000000000803f0000000000000000000080bf948ddbc17440ca4230764843000000007440ca42000000000000803f000000000000803f0000000000000000000080bf307648437440ca42
+    _typelessdata: 958ddbc1143f1a2ba5c1efc1000000000000803f869dbc280000803f0000000000000000000080bf958ddbc1a5c1efc1948ddbc100000000553b73c0000000000000803f869dbc280000803f0000000000000000000080bf948ddbc1553b73c032764843143f1a2ba5c1efc1000000000000803f869dbc280000803f0000000000000000000080bf32764843a5c1efc13076484300000000553b73c0000000000000803f859dbc280000803f0000000000000000000080bf30764843553b73c0948ddbc1000000007440ca42000000000000803f000000000000803f0000000000000000000080bf948ddbc17440ca4230764843000000007440ca42000000000000803f000000000000803f0000000000000000000080bf307648437440ca42
   m_CompressedMesh:
     m_Vertices:
       m_NumItems: 0
@@ -74528,8 +74528,8 @@ Mesh:
       m_BitSize: 0
     m_UVInfo: 0
   m_LocalAABB:
-    m_Center: {x: 86.50878, y: 2.7399665e-13, z: 40.76111}
-    m_Extent: {x: 113.95292, y: 2.7399665e-13, z: 60.364777}
+    m_Center: {x: 86.50878, y: 2.7399665e-13, z: 35.578167}
+    m_Extent: {x: 113.95292, y: 2.7399665e-13, z: 65.54772}
   m_MeshUsageFlags: 0
   m_CookingOptions: 30
   m_BakedConvexCollisionMesh: 
@@ -89603,7 +89603,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: f7124e6c42c08184f92be6d77ea258ca, type: 2}
+  - {fileID: 2100000, guid: fc135f769f2e1ee49b6a6c097d9145f8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -89708,18 +89708,18 @@ MonoBehaviour:
   - m_Vertices: 07000000
   m_SharedTextures: []
   m_Positions:
-  - {x: -27.444132, y: 5.479933e-13, z: -19.603672}
+  - {x: -27.444132, y: 5.479933e-13, z: -29.969553}
   - {x: -27.44413, y: 0, z: -3.8004963}
-  - {x: 200.4617, y: 5.479933e-13, z: -19.603672}
+  - {x: 200.4617, y: 5.479933e-13, z: -29.969553}
   - {x: 200.46167, y: 0, z: -3.8004963}
   - {x: -27.44413, y: 0, z: -3.8004963}
   - {x: -27.44413, y: 0, z: 101.125885}
   - {x: 200.46167, y: 0, z: -3.8004963}
   - {x: 200.46167, y: 0, z: 101.125885}
   m_Textures0:
-  - {x: -27.444132, y: -19.603672}
+  - {x: -27.444132, y: -29.969553}
   - {x: -27.44413, y: -3.8004963}
-  - {x: 200.4617, y: -19.603672}
+  - {x: 200.4617, y: -29.969553}
   - {x: 200.46167, y: -3.8004963}
   - {x: -27.44413, y: -3.8004963}
   - {x: -27.44413, y: 101.125885}
@@ -89745,7 +89745,7 @@ MonoBehaviour:
   m_PreserveMeshAssetOnDestroy: 0
   assetGuid: 
   m_Mesh: {fileID: 1224057321}
-  m_VersionIndex: 9351
+  m_VersionIndex: 9581
   m_IsSelectable: 1
   m_SelectedFaces: 
   m_SelectedEdges: []
@@ -89759,7 +89759,7 @@ Transform:
   m_GameObject: {fileID: 1445727642}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -678.42, y: 0.0001, z: 25.297}
+  m_LocalPosition: {x: -678.42, y: 0.0001, z: 108.5}
   m_LocalScale: {x: 8.840319, y: 3.4484, z: 8.05098}
   m_ConstrainProportionsScale: 0
   m_Children: []
