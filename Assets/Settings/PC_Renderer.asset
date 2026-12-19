@@ -160,7 +160,8 @@ MonoBehaviour:
   - {fileID: 3267112206823350529}
   - {fileID: -8349596469731042218}
   - {fileID: 6518056176357980575}
-  m_RendererFeatureMap: ad6b866f10d7b46cea84fe06657b163134510f891fdd828979c653e8c2f03f04a110d47bddd5c86a6057b08677eff07c89bd88fc60d9f00bdee3159aa04945eab89eecb8e1651bf9e88603d17a7bfe8f01610c013e1d572d565cd3b33f46208c9fb9dbe98ec9745a
+  - {fileID: 7640973901290726072}
+  m_RendererFeatureMap: ad6b866f10d7b46cea84fe06657b163134510f891fdd828979c653e8c2f03f04a110d47bddd5c86a6057b08677eff07c89bd88fc60d9f00bdee3159aa04945eab89eecb8e1651bf9e88603d17a7bfe8f01610c013e1d572d565cd3b33f46208c9fb9dbe98ec9745ab8e2769447310a6a
   m_UseNativeRenderPass: 1
   xrSystemData: {fileID: 0}
   postProcessData: {fileID: 11400000, guid: 41439944d30ece34e96484bdb6645b55, type: 2}
@@ -278,11 +279,31 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b00045f12942b46c698459096c89274e, type: 3}
   m_Name: FullScreenPassRendererFeature
   m_EditorClassIdentifier: 
-  m_Active: 1
+  m_Active: 0
   injectionPoint: 600
   fetchColorBuffer: 1
   requirements: 0
   passMaterial: {fileID: 2100000, guid: 63f8820a75f7e7f4bbde4d0e46691097, type: 2}
+  passIndex: 0
+  bindDepthStencilAttachment: 0
+  m_Version: 1
+--- !u!114 &7640973901290726072
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b00045f12942b46c698459096c89274e, type: 3}
+  m_Name: FullScreenPassRendererFeature
+  m_EditorClassIdentifier: 
+  m_Active: 1
+  injectionPoint: 600
+  fetchColorBuffer: 1
+  requirements: 0
+  passMaterial: {fileID: 2100000, guid: 2efd93f8bd36c8b4dab97b25ad814fab, type: 2}
   passIndex: 0
   bindDepthStencilAttachment: 0
   m_Version: 1

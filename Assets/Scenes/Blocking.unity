@@ -7030,7 +7030,7 @@ PrefabInstance:
     - target: {fileID: -2720221069562527839, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 628418c87b0270e4fb1a39da50899f37, type: 2}
+      objectReference: {fileID: 2100000, guid: 265c8d57af1278f4292af3d5927db330, type: 2}
     - target: {fileID: 919132149155446097, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: m_Name
       value: Lamp_Low (3)
@@ -16477,6 +16477,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1837382978216803561, guid: e72cc893c60fa684788d2f06c22a1849, type: 3}
+      propertyPath: m_Antialiasing
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1837382978216803561, guid: e72cc893c60fa684788d2f06c22a1849, type: 3}
+      propertyPath: m_RenderPostProcessing
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5851319897788720244, guid: e72cc893c60fa684788d2f06c22a1849, type: 3}
       propertyPath: m_Name
       value: Pj1
@@ -18786,7 +18794,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.24101685
+      value: -0.2359
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: m_LocalPosition.y
@@ -18794,7 +18802,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.0650818
+      value: -1.0373
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: m_LocalRotation.w
@@ -18827,7 +18835,7 @@ PrefabInstance:
     - target: {fileID: -2720221069562527839, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 628418c87b0270e4fb1a39da50899f37, type: 2}
+      objectReference: {fileID: 2100000, guid: 265c8d57af1278f4292af3d5927db330, type: 2}
     - target: {fileID: 919132149155446097, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: m_Name
       value: Lamp_Low (10)
@@ -20895,7 +20903,7 @@ PrefabInstance:
     - target: {fileID: -2720221069562527839, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 628418c87b0270e4fb1a39da50899f37, type: 2}
+      objectReference: {fileID: 2100000, guid: 265c8d57af1278f4292af3d5927db330, type: 2}
     - target: {fileID: 919132149155446097, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: m_Name
       value: Lamp_Low (5)
@@ -51638,7 +51646,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 172515602e62fb746b5d573b38a5fe58, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_IsGlobal: 0
+  m_IsGlobal: 1
   priority: 0
   blendDistance: 0
   weight: 1
@@ -54775,7 +54783,7 @@ PrefabInstance:
     - target: {fileID: -2720221069562527839, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 628418c87b0270e4fb1a39da50899f37, type: 2}
+      objectReference: {fileID: 2100000, guid: 265c8d57af1278f4292af3d5927db330, type: 2}
     - target: {fileID: 919132149155446097, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: m_Name
       value: Lamp_Low (2)
@@ -56037,7 +56045,7 @@ PrefabInstance:
     - target: {fileID: -2720221069562527839, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 628418c87b0270e4fb1a39da50899f37, type: 2}
+      objectReference: {fileID: 2100000, guid: 265c8d57af1278f4292af3d5927db330, type: 2}
     - target: {fileID: 919132149155446097, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: m_Name
       value: Lamp_Low (19)
@@ -84146,6 +84154,52 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3917959286568894627, guid: a4974b0e029329046b99e774410b1d58, type: 3}
   m_PrefabInstance: {fileID: 1111545409}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1382235243
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1382235245}
+  - component: {fileID: 1382235244}
+  m_Layer: 0
+  m_Name: DiscordPrecense
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1382235244
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1382235243}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e6150b36bfdbca47a3210bcfbcba1f1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  applicationId: 1583635645035843637
+  largeImageKey: logo
+--- !u!4 &1382235245
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1382235243}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 79.43243, y: 2.8848872, z: -22.866402}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1382505249
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -97819,7 +97873,7 @@ PrefabInstance:
     - target: {fileID: -2720221069562527839, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 628418c87b0270e4fb1a39da50899f37, type: 2}
+      objectReference: {fileID: 2100000, guid: 265c8d57af1278f4292af3d5927db330, type: 2}
     - target: {fileID: 919132149155446097, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: m_Name
       value: Lamp_Low (11)
@@ -104681,7 +104735,7 @@ PrefabInstance:
     - target: {fileID: -2720221069562527839, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 628418c87b0270e4fb1a39da50899f37, type: 2}
+      objectReference: {fileID: 2100000, guid: 265c8d57af1278f4292af3d5927db330, type: 2}
     - target: {fileID: 919132149155446097, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: m_Name
       value: Lamp_Low
@@ -109899,7 +109953,7 @@ PrefabInstance:
     - target: {fileID: -2720221069562527839, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 628418c87b0270e4fb1a39da50899f37, type: 2}
+      objectReference: {fileID: 2100000, guid: 265c8d57af1278f4292af3d5927db330, type: 2}
     - target: {fileID: 919132149155446097, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: m_Name
       value: Lamp_Low (18)
@@ -116552,7 +116606,7 @@ PrefabInstance:
     - target: {fileID: -2720221069562527839, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 628418c87b0270e4fb1a39da50899f37, type: 2}
+      objectReference: {fileID: 2100000, guid: 265c8d57af1278f4292af3d5927db330, type: 2}
     - target: {fileID: 919132149155446097, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: m_Name
       value: Lamp_Low (1)
@@ -130282,7 +130336,7 @@ PrefabInstance:
     - target: {fileID: -2720221069562527839, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 628418c87b0270e4fb1a39da50899f37, type: 2}
+      objectReference: {fileID: 2100000, guid: 265c8d57af1278f4292af3d5927db330, type: 2}
     - target: {fileID: 919132149155446097, guid: 1425a34412f868b4182033a27b72749a, type: 3}
       propertyPath: m_Name
       value: Lamp_Low (4)
@@ -135755,3 +135809,4 @@ SceneRoots:
   - {fileID: 1026238358}
   - {fileID: 2056725822}
   - {fileID: 1019177825}
+  - {fileID: 1382235245}
