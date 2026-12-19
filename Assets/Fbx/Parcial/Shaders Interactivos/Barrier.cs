@@ -5,8 +5,8 @@ public class Barrier : MonoBehaviour
     public Transform Player;
     public Collider Barrera;   // cambiá el tipo: ahora es el Collider, no el Transform
     public Material Limit;
-    public float nearDist = 0.5f;  // a esta distancia o menos, opacidad 1
-    public float farDist = 6f;     // a esta distancia o más, opacidad 0
+    public float nearDist = 0.5f;  
+    public float farDist = 6f;     
     public float Distance;
     float Opacity;
     public Collider[] paredes; // las 4
