@@ -24,25 +24,32 @@ public class inspectionMOde : MonoBehaviour
 
     void OnDisable() => interactAction.Disable();
 
+
     public void EnterInspectMode()
     {
-        isInspecting = true;
-        starterAssetsInputs.cursorLocked = false;
-        Cursor.lockState = CursorLockMode.None;
-        Cursor.visible = true;
+        FadeManager.Instance.FadeInOut();
+        
+            isInspecting = true;
+            starterAssetsInputs.cursorLocked = false;
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
 
-        playerCameraObject.SetActive(false);
-        inspectCamera.gameObject.SetActive(true);
+            playerCameraObject.SetActive(false);
+            inspectCamera.gameObject.SetActive(true);
+        
     }
 
     public void ExitInspectMode()
     {
-        isInspecting = false;
-        starterAssetsInputs.cursorLocked = true;
-        Cursor.lockState = CursorLockMode.Locked;
-        Cursor.visible = false;
+        FadeManager.Instance.FadeInOut();
+        
+            isInspecting = false;
+            starterAssetsInputs.cursorLocked = true;
+            Cursor.lockState = CursorLockMode.Locked;
+            Cursor.visible = false;
 
-        inspectCamera.gameObject.SetActive(false);
-        playerCameraObject.SetActive(true);
+            inspectCamera.gameObject.SetActive(false);
+            playerCameraObject.SetActive(true);
+        
     }
 }

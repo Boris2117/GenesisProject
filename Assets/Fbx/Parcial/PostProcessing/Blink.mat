@@ -37,9 +37,11 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _blinkAmount: -0.42
+    - _Period: 100
+    - _blinkAmount: 0.25
     - _sideCurveStrenght: 1.84
-    - _softness: -0.3
+    - _softness: -0.22
+    - _speed: 1
     m_Colors:
     - _fadecolor: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []
