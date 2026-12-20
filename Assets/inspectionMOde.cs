@@ -6,7 +6,7 @@ public class inspectionMOde : MonoBehaviour
 {
     public StarterAssetsInputs starterAssetsInputs; // asignalo en el Inspector
     
-    public Camera inspectCamera;
+    public Camera DoorCamera;
     public GameObject playerCameraObject;
     public bool isInspecting;
 
@@ -35,7 +35,7 @@ public class inspectionMOde : MonoBehaviour
             Cursor.visible = true;
 
             playerCameraObject.SetActive(false);
-            inspectCamera.gameObject.SetActive(true);
+            DoorCamera.gameObject.SetActive(true);
         
     }
 
@@ -48,7 +48,7 @@ public class inspectionMOde : MonoBehaviour
             Cursor.lockState = CursorLockMode.Locked;
             Cursor.visible = false;
 
-            inspectCamera.gameObject.SetActive(false);
+            DoorCamera.gameObject.SetActive(false);
             playerCameraObject.SetActive(true);
         
     }
